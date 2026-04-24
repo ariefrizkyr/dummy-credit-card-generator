@@ -190,7 +190,16 @@ export default function Home() {
       <footer className="border-t border-hairline bg-white">
         <div className="mx-auto flex w-full max-w-3xl flex-col gap-2 px-6 py-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-muted">
-            Free and open source. Built for developers and QA teams.
+            Free and open source. Built by{' '}
+            <a
+              href="https://ariefrizkyr.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-ink underline decoration-hairline underline-offset-4 hover:decoration-brand hover:text-brand"
+            >
+              Arief R Ramadhan
+            </a>
+            .
           </p>
           <a
             href="https://github.com/ariefrizkyr/dummy-credit-card-generator"
